@@ -1,0 +1,50 @@
+<html>
+<head>
+<title>lovee</title>
+<style>
+body {
+    background: #e6c8e1;
+    text-align: center;
+    margin-top: 50px;
+}
+img {
+    display: block;
+    margin: 0 auto;
+}
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.btn, .link-btn {
+    background: #ffb6c1;
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+#run {
+    position: relative;
+}
+</style>
+</head>
+<body>
+
+
+<img src="cat.gif" width="250" height="250">
+
+<h3><em>Хочешь открыть?...</em></h3>
+
+<div class="buttons">
+    <a href="neend.html" class="link-btn">Да</a>
+    <button id="run" class="btn" onmouseover="this.style.position='absolute'; this.style.left=Math.random()*80+10+'%'; this.style.top=Math.random()*80+10+'%'">Нет</button>
+</div>
+
+</body>
+</html>
